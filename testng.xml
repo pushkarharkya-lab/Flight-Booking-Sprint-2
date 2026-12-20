@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Flight Ticket Booking Suite">
+
+    <test name="Flight Booking Tests">
+
+        <classes>
+            <class name="com.flight.tests.FlightSearchTest"/>
+            <class name="com.flight.tests.BookingValidationTest"/>
+            <class name="com.flight.tests.BookingEndToEndTest"/>
+            <class name="com.flight.tests.PassengerDetailsTest"/>
+        </classes>
+
+    </test>
+
+</suite>
